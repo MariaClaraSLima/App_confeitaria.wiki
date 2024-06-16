@@ -1,4 +1,5 @@
 **PEOJETO EM DESENVOLVIMENTO**
+**CÓDIGO MAIS RECENTE ESTÁ NA BRANCH MASTER**
 
 # DESCRIÇÃO DO PROJETO
 O projeto foi realizado com o intuito de criar um aplicativo informativo que mostrasse as informações de confeitarias temáticas de São Paulo, durante seu desenvolvimento inicial, o projeto contém cinco confeitarias, apresentando suas imagens e um breve texto descritivo sobre cada uma (dados verídicos)
