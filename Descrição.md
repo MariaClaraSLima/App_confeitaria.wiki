@@ -9,6 +9,7 @@ A tela main é composta por uma lista de confeitarias que serão apresentadas na
 Na tela dois temos o código responsavel por chamar as informações da confeitaria escolhida (tela dinamica) tal como, a estilização de tais informações
 
 #PROTOTIPO DO PROJETO
+
 ![image](https://github.com/MariaClaraSLima/App_confeitaria/assets/127444501/1999e645-f7dd-4da2-ad8a-bf983988f494)
 
 Tela um 
