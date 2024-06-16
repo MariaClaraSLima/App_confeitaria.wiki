@@ -10,9 +10,11 @@ Na tela dois temos o código responsavel por chamar as informações da confeita
 
 #PROTOTIPO DO PROJETO
 ![image](https://github.com/MariaClaraSLima/App_confeitaria/assets/127444501/1999e645-f7dd-4da2-ad8a-bf983988f494)
+
 Tela um 
 
 ![image](https://github.com/MariaClaraSLima/App_confeitaria/assets/127444501/64e3f547-0ad9-4461-8eb0-5654c2f1a7a6)
+
 Tela dois 
 
 *As telas do prótotipo não são uma representação detalhada de comoo será o projeto, não contendo informações ou cores utilizadas*
